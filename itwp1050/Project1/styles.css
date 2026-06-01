@@ -1,0 +1,166 @@
+/* 
+Filename: styles.css
+Author: Brent Larke
+Course: CSS Fundamentals
+Assignment: Stylesheet for Project 1
+*/
+
+/* create a global variable using the :root selector */
+:root {
+    --white: #FFFFFF; /* Hex code for white */
+}
+
+/* create a rule using the universal selector */
+* {
+    box-sizing: border-box;
+}
+
+/* create a rule for the body selector */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* create a class named header */
+.header {
+
+    background-color: var(--white);
+
+    background-image: url("images/baseball_headerimage.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    height: 250px;
+
+    border-radius: 10px;
+
+    /* set the X offset to 0, the Y offset to 0, the blur radius to 25px, and the color to black*/
+    box-shadow: inset 0 0 25px black; 
+}
+
+/* create a h1 element selector */
+h1 {
+    /* set the text color to the global white variable */
+    color: var(--white);
+    
+    /* add padding of 15 pixels  */
+    padding: 15px;
+}
+
+/* create a h2 element selector */
+h2 {
+    /* center align the text */
+    text-align: center;
+    
+    /* add padding of 0 */
+    padding: 0;
+}
+
+/* create an image element selector */
+img {
+    /* set a border*/
+    border: 3px double black;
+    
+    /* set a border radius of 10 pixels */
+    border-radius: 10px;
+    
+    /* set padding to 5 pixels */
+    padding: 5px;
+    
+    /* set the width to 100% */
+    width: 100%;
+    
+    /* set the height to auto */
+    height: auto;
+}
+
+/* create ID selectors for awards and info */
+#awards, #info {
+    /* align the text to the left */
+    text-align: left;
+    
+    /* set the font size to 85% */
+    font-size: 85%;
+}
+
+/* create an ID selector for retired */
+#retired {
+    /* set the text color to maroon */
+    color: maroon;
+    
+    /* set the font weight to bold */
+    font-weight: bold;
+}
+/* create a class named highlights */
+.highlights {
+    /* align the text to the left */
+    text-align: left;
+
+    /* set the font size to 85% */
+    font-size: 85%;
+}
+
+/* create a class named headlines */
+.headlines {
+    /* set the font size to 85% */
+    font-size: 85%;
+
+    /* set the font weight to bold */
+    font-weight: bold;
+
+    /* align the text to the center */
+    text-align: center;
+}
+/* create a class named column */
+.column {
+    /* set float to left */
+    float: left;
+    /* add padding of 10 pixels to the top */
+    padding-top: 10px;
+    /* add padding of 10 pixels to the right */
+    padding-right: 10px;
+    /* set the width to 30% */
+    width: 30%;
+}
+/* create a class named column.side */
+.column.side {
+    /* set the width to 30% */
+    width: 30%;
+    /* set the text color to the global white variable */
+    background-color: var(--white);
+}
+/* create a class named column.middle */
+.column.middle {
+    /* set the width to 40% */
+    width: 40%;
+}
+
+.row:after {
+    /* create a pseudo-element after the .row element */
+    content: "";
+    /* make the pseudo-element behave like a block-level element */
+    display: table;
+    /* clear any floated elements within the .row */
+    clear: both;
+}
+
+/* apply styles only when the viewport width is 600 pixels or less */
+@media (max-width: 600px){
+
+    /* set the width of both side and middle columns to 100% */
+    .column.side, .column.middle {
+
+        /* set the width to 100% */
+        width: 100%;
+    }
+}
+/* create a class selector named footer_validation */
+.footer_validation {
+    /* add padding of 20 pixels */
+    padding: 20px;
+
+    /* align the text to the center */
+    text-align: center;
+
+    /* set the font size to 11 pixels */
+    font-size: 11px;
+}

@@ -1,0 +1,98 @@
+/* CSS Style Sheet for the Week 4 Homework Assignment */
+/* Brent Larke */
+
+/* Add style elements for the body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+/* Add style elements for the table */
+table {
+    border: none;
+    width: 750px;
+    padding: 0;
+    margin: auto;
+}
+
+/* Add style elements for the first header */
+h1 {
+    color: #0066cc;
+}
+
+/* Add style elements for the third header */
+h3 {
+    color: #0066cc;
+    background-color: #eee;
+    padding: 5px;
+    border-radius: 5px;
+    max-width: 150px;
+}
+
+/* Add style elements for the fifth header */
+h5 {
+    color: #000000;
+    font-style: italic;
+}
+
+/* Add style elements for the horizontal rule */
+hr {
+    border: none;
+    border-top: 1px dotted #000000; /*the border*/
+    height: 1px;
+}
+
+/* Add style elements for the image */
+img {
+    float:right;
+    border: 1px solid #000000;
+    border-right: 3px solid #000000;
+    border-bottom: 3px solid #000000;
+    margin: 0px 5px 10px 10px;
+}
+
+/* Add style elements for the anchor tags */
+a:link {
+    color: #0066cc; /* cool blue */
+}
+a:visited {
+    color: #0066cc; /* cool blue */
+}
+a:hover {
+    text-decoration: none;
+    color: #ff9900; /* yellow */
+    font-weight: bold;
+}
+a:active {
+    text-decoration: underline;
+    color: #0066cc; /* cool blue */
+}
+
+/* Create the travel tip class */
+.travel_tip {
+    background-color: #ff9900; /* yellow */
+    padding: 5px 5px 5px 5px;
+    border: 1px black solid;
+    margin: 40px 5px 5px 0px
+}
+
+/* Create the quote area class */
+.quote {
+    font-style: italic;
+    margin: 10px 10px 10px 10px;
+    color: #666666;
+}
+
+/* Create the copyright id*/
+#copyright {
+    font-size: 9px;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Add style elements for the unordered lists */
+ul li {
+    list-style-type: sq;
+    color: #666666;
+    list-style-position: inside;
+}

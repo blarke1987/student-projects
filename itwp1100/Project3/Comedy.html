@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Comedy</title>
+        <script src="js/modernizr.custom.05819.js" defer></script>
+        <link rel="stylesheet" href="index.css">
+
+        
+    </head>
+    
+    <body>
+        <a id="TopOfPage"></a>
+        
+        <header>
+            <h1>Comedy</h1>
+        </header>
+        
+        <nav>
+            
+            <a href="../index.htm">Course Homepage</a> - <a href="../Project3/index.html">Main Page</a> - <a href="../Project3/Horror.html">Horror</a> - <a href="../Project3/Action.html">Action</a> - <a href="../Project3/Form.html">Contact Form</a>
+            
+        </nav>
+
+        <main>
+            <div>
+                <p id="genreIntro" class="genreIntro">The comedy film genre revolves around humor and laughter, aiming to entertain and amuse audiences through comedic situations, dialogue, and characters. These films often rely on clever wordplay, slapstick humor, satire, parody, and absurdity to create laughs. Comedy films can cover a wide range of subgenres, including romantic comedies, screwball comedies, dark comedies, and more, each offering their unique take on humor. While the primary goal of comedy films is to elicit laughter, they can also address social issues, human relationships, and everyday challenges, often providing a lighthearted and relatable perspective on the complexities of life.</p>
+            </div>
+            
+            <div id="seasonPreviewBox">
+                <h2>Welcome to Season One!</h2>
+                <h3>In season one we will be looking at the following films: </h3>
+                <div id="seasonMovieBox">
+                    <ul>
+                        <li>Dont Look Up</li>
+                        <li>Step Brothers</li>
+                        <li>Dumb and Dumber</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div id="movieDataBox">
+
+                <div id="dontlookupBox" class="movieBox">
+                    <h3>Don't Look Up</h3>
+                    <figure>
+                        <img src="images/dontlookup.jpg" alt="a look of worry on the characters faces featured on the title card" title="Don't Look Up (released 2021)">
+                        <figcaption>"Stargazing Panic: Don't Look Up - A Cosmic Comedy of Warning Signs Ignored."</figcaption>
+                        <p>"Don't Look Up" is a satirical dark comedy film that follows two low-level astronomers, Kate Dibiasky (Jennifer Lawrence) and Dr. Randall Mindy (Leonardo DiCaprio), who discover a planet-threatening comet on a collision course with Earth. Despite their urgent warnings to the world and attempts to raise awareness, their dire message is met with skepticism, apathy, and political maneuvering. As the comet's arrival draws closer, chaos and absurdity ensue, highlighting humanity's collective denial and the media-driven spectacle surrounding imminent global catastrophe. The film serves as a sharp critique of society's tendency to ignore impending crises, blending humor and social commentary to explore the consequences of willful ignorance in the face of existential threats.</p>
+                    </figure>
+                </div>
+            
+            
+                <div id="stepbrothersBox" class="movieBox">
+                    <h3>Step Brothers</h3>
+                    <figure>
+                        <img src="images/stepbrothers.jpg" alt="family bonding photo shoot for the movie poster" title="Step Brothers (released 2008)">
+                        <figcaption>"From Rivals to Roommates: Step Brothers - A Hilarious Tale of Grown-Up Silliness and Unlikely Bonds."</figcaption>
+                        <p>"Step Brothers" is a raucous comedy film that centers on Brennan Huff (Will Ferrell) and Dale Doback (John C. Reilly), two middle-aged men who become stepbrothers when their single parents marry. The overgrown man-children are forced to live together and hilariously clash, initially engaging in absurd pranks and rivalries. However, their antics eventually lead to an unexpected and comical bond as they team up to tackle adult responsibilities and prove themselves to their successful parents. The film is a riotous exploration of arrested development, unconventional friendships, and the absurdity of grown men refusing to grow up, delivering a mix of outrageous humor and heartfelt moments.</p>
+                    </figure>
+                </div>
+
+                <br>
+                <div id="dumbanddumberBox" class="movieBox">
+                    <h3>Dumb and Dumber</h3>
+                    <figure>
+                        <img src="images/dumbanddumber.jpg" alt="two guys making goofy expressions" title="Dumb and Dumber (released 1994)">
+                        <figcaption>"Embark on a Side-Splitting Odyssey: Dumb and Dumber - Two Fools, One Epic Adventure."</figcaption>
+                        <p>"Dumb and Dumber" is a slapstick comedy film that follows the misadventures of two dim-witted friends, Lloyd Christmas (Jim Carrey) and Harry Dunne (Jeff Daniels), as they embark on a cross-country road trip from Rhode Island to Aspen, Colorado, to return a briefcase left behind by a woman Lloyd has fallen for. Unbeknownst to them, the briefcase contains ransom money, and they become unwittingly involved in a criminal scheme. Their hilarious and often absurd antics, fueled by their lack of intelligence and social grace, lead to a series of outrageous and comical situations, making "Dumb and Dumber" a classic in the realm of lowbrow humor and buddy comedies.</p>
+                    </figure>
+                </div>
+
+            </div>
+
+            <h2>Which film interests you the most?</h2>
+            <div id="comedyRadioGroup">
+                <div class="comedyRadioGroup">
+                    <input type="radio" value="Dont Look Up" name="comedyRadio" id="dontlookupRadio">
+                    <label for="dontlookupRadio" checked="true">Dont Look Up</label>
+                </div>
+                <div class="comedyRadioGroup">
+                    <input type="radio" value="Step Brothers" name="comedyRadio" id="stepbrothersRadio">
+                    <label for="stepbrothersRadio">Step Brothers</label>
+                </div>
+                <div class="comedyRadioGroup">
+                    <input type="radio" value="Dumb and Dumber" name="comedyRadio" id="dumbanddumberRadio">
+                    <label for="dumbanddumberRadio">Dumb and Dumber</label>
+                </div>
+                <input type="button" id="comedySubmitBtn" value="Submit" onclick="getRadioValue()">
+                <br>
+                <label id="resultLabel"></label>
+                <p id="resultDataDontLook" style="display: none;"><b>Did you know:</b>Did you know:</b>"Don't Look Up" directed by Adam McKay and released in 2021, had a production budget of around $75 million. Due to a streaming release, the movie's worldwide gross revenue was approximately less than $1 million. </p>
+                <p id="resultDataBrothers" style="display: none;"><b>Did you know:</b>"Step Brothers," released in 2008 and starring Will Ferrell and John C. Reilly, had a worldwide box office gross of approximately $128 million. This figure includes both domestic (U.S. and Canada) and international earnings. </p>
+                <p id="resultDataDumb" style="display: none;"><b>Did you know:</b>"Dumb and Dumber," released in 1994 and starring Jim Carrey and Jeff Daniels, had a worldwide box office gross of approximately $247 million. This figure includes both domestic (U.S. and Canada) and international earnings.</p>
+                <p><a href="#TopOfPage">Top Of Page</a></p>
+            </div>
+
+        </main>
+        <footer id="footer">
+            <p>EDUCATIONAL ONLY, NO COMMERCIAL VALUE.</p>
+            <a href="mailto:blarke1987@yahoo.com">E-Mail Me Here</a>
+            <p id="validation">
+                <a href="https://validator.w3.org/nu/?doc=https%3A%2F%2Flarkeb347.macombserver.net%2Fitwp1100%2FProject1%2FSeasonTwo.html" title="HTML5 Validation - W3C">HTML5 Validation</a></p>
+        </footer>
+        
+        <script>
+            var dontlookupBtn = document.getElementById('dontlookupRadio');
+            var stepbrothersBtn = document.getElementById('stepbrothersRadio');
+            var dumbanddumberBtn = document.getElementById('dumbanddumberRadio');
+            var comedySubmitBtn = document.getElementById('comedySubmitBtn');
+
+            var movieOneData = document.getElementById('resultDataDontLook');
+            var movieTwoData = document.getElementById('resultDataBrothers');
+            var movieThreeData = document.getElementById('resultDataDumb');
+
+
+            function getRadioValue(){
+                let selectedValue = '';
+                if (dontlookupBtn.checked) {
+                    selectedValue = dontlookupBtn.value;
+                    
+                    movieOneData.style.display = "block";
+                         
+                    comedySubmitBtn.disabled = true;
+               } else if (stepbrothersBtn.checked){
+                    selectedValue = stepbrothersBtn.value;
+                    
+                    movieTwoData.style.display = "block";
+
+                    comedySubmitBtn.disabled = true;
+                } else if (dumbanddumberBtn.checked){
+                    selectedValue = dumbanddumberBtn.value;
+                        
+                    movieThreeData.style.display = "block";
+                    
+                    comedySubmitBtn.disabled = true;
+                }
+                const result = document.getElementById('resultLabel');
+                resultLabel.textContent = `Your selection is: ${selectedValue}`;
+            
+            }
+
+
+            
+            
+        </script>
+    </body>
+</html>

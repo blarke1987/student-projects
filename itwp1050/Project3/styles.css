@@ -1,0 +1,134 @@
+/* 
+Filename: styles.css 
+Author: Brent Larke
+Course: 1050 ITCS
+Date: 4/28/2025
+Assignment: Stylesheet for Project 3
+*//* Root variables */
+:root {
+    --pageColor: #f5f5f5ce; /* light gray, easy to read over a background image */
+}
+
+/* Load custom font */
+@font-face {
+    font-family: 'headlineFont'; /* custom nickname */
+    src: url('webfonts/Amatic_SC/AmaticSC-Regular.ttf') format('truetype');
+}
+
+/* Main page styles */
+body {
+    font-family: 'headlineFont', Arial, Helvetica, sans-serif;
+    margin: 3rem; /* space around the whole page */
+    padding: 0;
+    box-sizing: border-box;
+    background: url('images/background.jpg') no-repeat center center fixed;
+    background-size: cover; /* make background cover entire screen */
+    background-color: var(--pageColor); /* backup color if image fails */
+    font-size: 1.2rem; /* slightly larger default text */
+}
+
+/* Header styles */
+h1 {
+    font-family: 'headlineFont', Arial, Helvetica, sans-serif;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* shadow for better readability */
+    text-align: center;
+    font-size: 3rem; /* large heading */
+}
+
+/* Footer links */
+footer {
+    font-family: 'headlineFont', Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 1rem;
+    margin: 50px 0;
+}
+
+/* Link styles */
+a {
+    text-decoration: underline;
+    color: var(--pageColor);
+    font-size: 1.1rem;
+}
+
+a:link {
+    text-decoration: underline;
+    color: var(--pageColor);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+a:visited {
+    text-decoration: underline;
+    color: purple;
+    font-size: 1.1rem;
+}
+
+a:hover {
+    text-decoration: none;
+    color: darkorange;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+a:active {
+    text-decoration: underline wavy red;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* Main heading and paragraph text */
+.responsive-text {
+    font-size: 3rem; /* for h1 */
+    line-height: 1.5;
+    color: rgb(0, 0, 0); /* darker for readability */
+}
+
+p.responsive-text {
+    font-size: 1rem; /* smaller for paragraphs */
+    line-height: 1.5;
+    color: rgb(0, 0, 0); /* black text for contrast */
+    text-align: justify;
+}
+
+/* Description text below images */
+.image-text {
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'headlineFont', Arial, Helvetica, sans-serif;
+}
+
+/* Responsive style for small screens */
+@media (max-width: 600px) {
+    .responsive-text {
+        font-size: 1.5rem; /* adjust heading on smaller devices */
+    }
+}
+
+/* Container around the intro section */
+.container {
+    max-width: 800px; /* limit the width */
+    margin: 0 auto; /* center it */
+    padding: 20px;
+}
+
+/* Grid layout for photo gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+/* Styling the gallery images */
+.gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 2px 4px 8px 10px rgba(0, 0, 0, 0.1); /* soft shadow around images */
+    transition: transform 0.4s ease-in-out; /* smooth zoom on hover */
+}
+
+.gallery img:hover {
+    transform: scale(1.3); /* zoom image when hovered */
+}

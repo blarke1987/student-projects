@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Action</title>
+        <script src="js/modernizr.custom.05819.js" defer></script>
+        <link rel="stylesheet" href="index.css">
+
+        
+    </head>
+    
+    <body>
+        <a id="TopOfPage"></a>
+        
+        <header>
+            <h1>Action</h1>
+        </header>
+        
+        <nav>
+            
+            <a href="../index.htm">Course Homepage</a> - <a href="../Project3/index.html">Main Page</a> - <a href="../Project3/Horror.html">Horror</a> - <a href="../Project3/Comedy.html">Comedy</a> - <a href="../Project3/Form.html">Contact Form</a>
+            
+        </nav>
+
+        <main>
+            <div id="genreIntro" class="genreIntro">
+                <p>The action film genre is characterized by its emphasis on dynamic and high-energy sequences, often involving physical combat, daring stunts, and intense chase scenes. Action films typically follow a protagonist or group of heroes who are engaged in a mission, often involving rescuing hostages, thwarting villains, or seeking justice. These movies commonly feature explosions, gunfights, martial arts, and spectacular special effects, all of which contribute to a sense of excitement and adrenaline. While action films are known for their visceral and thrilling moments, they can also explore themes of heroism, morality, and resilience, making them a popular and influential genre in the world of cinema.</p>
+            </div>
+            <div id="seasonPreviewBox">
+                <h2>Welcome to Season One!</h2>
+                <h3>In season one we will be looking at the following films: </h3>
+                <div id="seasonMovieBox">
+                    <ul>
+                        <li>Everything Everywhere All at Once</li>
+                        <li>Eraser</li>
+                        <li>Bullet Train</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div id="movieDataBox">        
+            
+                <div id="everythingeverywhereallatonceBox" class="movieBox">
+                    <h3>Everything Everywhere All at Once</h3>
+                    <figure>
+                        <img src="images/everythingeverywhereallatonce.jpg" alt="the movie poster for Everything Everywhere All at Once featuring a hectic display of colors" title="Everything Everywhere All at Once (released 2022)">
+                        <figcaption>"Boundless Realms Unite: Embark on a Multiverse Odyssey with Everything Everywhere All at Once"</figcaption>
+                        <p>"Everything, Everywhere, All at Once" is a visually stunning and genre-blending film that follows a Chinese-American widow named Mrs. Wang, portrayed by Michelle Yeoh, who discovers the existence of parallel universes after a mysterious event. As Mrs. Wang navigates different dimensions, her past, present, and future selves converge, and she must harness her newfound abilities to confront powerful cosmic forces and protect her family. The film masterfully blends elements of science fiction, fantasy, drama, and martial arts, creating a mesmerizing exploration of identity, family bonds, and the interconnectedness of all things across the vast expanse of the multiverse."</p>
+                    </figure>
+                </div>
+            
+                <div id="eraserBox" class="movieBox">
+                    <h3>Eraser</h3>
+                    <figure>
+                        <img src="images/eraser.jpg" alt="the movie poster for Easer featuring a serious protector leading a damsel in distress" title="Eraser (released 1996)">
+                        <figcaption>"Vanishing Acts of Justice: Eraser - Erase the Threat, Leave No Trace."</figcaption>
+                        <p>"Eraser" is a high-octane action thriller featuring Arnold Schwarzenegger as John Kruger, a skilled U.S. Marshal specialized in the Witness Protection Program. When he uncovers a sinister conspiracy involving a powerful defense contractor selling advanced weapons to criminals and terrorists, Kruger becomes a target himself. Employing his expertise, he must safeguard a crucial witness, dismantle the dangerous plot, and navigate through intense action sequences, all while confronting government corruption and deception."</p>
+                    </figure>
+                </div>
+
+                <div id="bullettrainBox" class="movieBox">
+                    <h3>Bullet Train</h3>
+                    <figure>
+                        <img src="images/bullettrain.jpg" alt="the movie poster for Bullet Train showing a wide asortment of characters overlaid a speeding train" title="Bullet Train (released 2022)">
+                        <figcaption>"Velocity of Vengeance: Bullet Train - Full Throttle Action On A One-Way Ride to Retribution."</figcaption>
+                        <p>"Bullet Train" is an action-thriller film centered around a group of assassins with different agendas who board a high-speed train in Tokyo. As the train hurtles towards its destination, tensions rise and chaos ensues as the assassins' paths intertwine, leading to a suspenseful game of cat and mouse. Filled with intense action sequences, unexpected twists, and a diverse cast of characters, "Bullet Train" explores themes of intrigue, survival, and the convergence of deadly intentions within the confined space of a speeding train.</p>
+                    </figure>
+                </div>
+            
+            </div>
+            
+            <h2>Which film interests you the most?</h2>
+            <div id="actionRadioGroup">
+                <div class="actionRadioGroup">
+                    <input type="radio" value="Everything Everywhere All at Once" name="actionRadio" id="everythingeverywhereallatonceRadio">
+                    <label for="everythingeverywhereallatonceRadio" checked>Everything Everywhere All at Once</label>
+                </div>
+                <div class="actionRadioGroup">
+                    <input type="radio" value="Eraser" name="actionRadio" id="eraserRadio">
+                    <label for="eraserRadio">Eraser</label>
+                </div>
+                <div class="actionRadioGroup">
+                    <input type="radio" value="Bullet Train" name="actionRadio" id="bullettrainRadio">
+                    <label for="bullettrainRadio">Bullet Train</label>
+                </div>
+                <input type="button" id="actionSubmitBtn" value="Submit" onclick="getRadioValue()">
+                <br>
+                <label id="resultLabel"></label>
+                
+                <p id="resultDataEverything" style="display: none;"><b>Did you know:</b>"Everything Everywhere All at Once," directed by Daniel Kwan and Daniel Scheinert and released in 2022, had a production budget of around $25 million. The movie's worldwide gross revenue was approximately $111 million. </p>
+                <p id="resultDataEraser" style="display: none;"><b>Did you know:</b>"Eraser," a 1996 action film directed by Chuck Russell and starring Arnold Schwarzenegger, had a worldwide box office gross of approximately $242 million. This figure includes both domestic (U.S. and Canada) and international earnings.</p>
+                <p id="resultDataBullet" style="display: none;"><b>Did you know:</b>"Bullet Train," directed by David Lietch and released in 2022, had a production budget of around $85 million. The movie's worldwide gross revenue was approximately $238 million. </p>
+                <p><a href="#TopOfPage">Top Of Page</a></p>
+            </div>
+            
+        </main>
+        
+        
+        <footer id="footer">
+            <p>EDUCATIONAL ONLY, NO COMMERCIAL VALUE.</p>
+             
+            <a href="mailto:blarke1987@yahoo.com">E-Mail Me Here</a>
+            <p id="validation">
+                <a href="https://validator.w3.org/nu/?doc=https%3A%2F%2Flarkeb347.macombserver.net%2Fitwp1100%2FProject1%2FSeasonThree.html" title="HTML5 Validation - W3C">HTML5 Validation</a></p>
+        </footer>
+        
+        <script>   
+            var everythingeverywhereallatonceBtn = document.getElementById('everythingeverywhereallatonceRadio');
+            var eraserBtn = document.getElementById('eraserRadio');
+            var bullettrainBtn = document.getElementById('bullettrainRadio');
+            var actionSubmitBtn = document.getElementById('actionSubmitBtn');
+
+
+            var movieOneData = document.getElementById('resultDataEverything');
+            var movieTwoData = document.getElementById('resultDataEraser');
+            var movieThreeData = document.getElementById('resultDataBullet');
+
+            function getRadioValue(){
+                let selectedValue = '';
+                
+                if (everythingeverywhereallatonceBtn.checked) {
+                    selectedValue = everythingeverywhereallatonceBtn.value;
+                    
+                    movieOneData.style.display = "block";
+
+                    actionSubmitBtn.disabled = true;
+                } else if (eraserBtn.checked){
+                    selectedValue = eraserBtn.value;
+
+                    movieTwoData.style.display = "block";
+                
+                    actionSubmitBtn.disabled = true;
+                } else if (bullettrainBtn.checked){
+                    selectedValue = bullettrainBtn.value;
+
+                    movieThreeData.style.display = "block";
+
+                    actionSubmitBtn.disabled = true;
+                }
+                const result = document.getElementById('resultLabel');
+                resultLabel.textContent = `Your selection is: ${selectedValue}`;
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,161 @@
+/*
+Homework 3
+Author: Brent Larke
+Date: 11/4/2024  
+
+Importance of Lit
+*/
+
+body {
+
+    /* add the a background gradient*/
+    background: linear-gradient(to right, rgba(255, 140, 0, 0.8), rgba(255, 69, 0, 0.8), rgba(255, 0, 0, 0.8));
+
+    /* set the font family*/
+    font-family: Arial, sans-serif;
+
+    /* set the color of the body text*/
+    color: #333;
+
+    /* set the margin*/
+    margin: 0;
+
+    /* set the padding*/
+    padding: 0;
+}
+
+h1 {
+
+    /* insert our header image */
+    background-image: url('bookHeader.jpg'); 
+
+    /* set the size of the background image*/
+    background-size: cover;
+
+    /* set the position of the background image*/
+    background-position: center;
+
+    /* set the background-repeat to no repeat*/
+    background-repeat: no-repeat;
+
+    /* set the color */
+    color: #685a23;
+
+    /* set the font size for the header*/
+    font-size: 2.5em;
+
+    /* set the text alignment to be center*/
+    text-align: center;
+
+    /* set the padding*/
+    padding: 1em;
+
+    /* set the margin top*/
+    margin-top: 0;
+
+    /* adding a text shadow */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); 
+
+    /* adding letter spacing */
+    letter-spacing: 1px; 
+
+    /* using small caps */
+    font-variant: small-caps;
+
+    /* preventing text wrapping */ 
+    white-space: nowrap; 
+}
+
+/* adding a border below the h1 element */
+h1::after {
+
+    /* set the content to be empty*/
+    content: '';
+
+    /* set the display to be block*/
+    display: block;
+
+    /* height of the border */
+    height: 4px; 
+
+    /* color of the border */
+    background-color: #8b792e;
+
+    /* margin for spacing */
+    margin: 1em 0;
+    
+    /* add a star for decoration */
+    content: "★"; 
+
+    /* add a color to the star*/
+    color: rgba(255, 140, 0, 0.8);
+}
+
+
+p {
+
+    /* add a gradient to the text area*/
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.9) 60%, rgba(200, 200, 255, 0.8) 100%);
+
+    /* set the padding*/
+    padding: 1em;
+
+    /* set the margin*/
+    margin: 0 2em 1em;
+
+    /* set the border radius*/
+    border-radius: 10px;
+
+    /* increased line height for spacing between lines */
+    line-height: 1.8; 
+}
+
+.styled-image {
+
+    /* makes the image a block element */
+    display: block; 
+
+    /* responsive width */
+    max-width: 80%; 
+
+    /* maintains aspect ratio */
+    height: auto; 
+
+    /* centers the image with vertical spacing */
+    margin: 20px auto; 
+
+    /* optional border */
+
+    border: 2px solid rgba(255, 255, 255, 0.8); 
+    /* optional rounded corners */
+
+    border-radius: 8px; 
+}
+
+footer {
+
+    /* set the background color for the footer*/
+    background-color: rgba(0, 0, 50, 0.8);
+
+    /* set the padding*/
+    padding: 1em;
+
+    /* set the text alignment to center*/
+    text-align: center;
+
+    /* set the color for the dash marks*/
+    color: rgba(0, 0, 50, 0.8);
+}
+
+footer a {
+    /* set the color for the footer anchor tags*/
+    color: #8b792e;
+
+    /* set the text decoration to none*/
+    text-decoration: none;
+}
+
+footer a:hover {
+    /* set the color for the hover*/
+    color: #352e11;
+}

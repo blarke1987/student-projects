@@ -1,0 +1,209 @@
+
+
+h1{
+    font-size: 55px;
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(163, 115, 55);
+    text-decoration: underline;
+}
+h2{
+    font-size: 45px;
+    text-align: center;
+    color: rgb(163, 115, 55);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+h3{
+    text-align: center;
+    font-size: 35px;
+    color: rgb(163, 115, 55);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+nav{
+    font-size: 30px;
+    text-align: center;
+    border-style: groove;
+    border-width: 5px;
+    border-radius: 5px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-color: rgb(163, 115, 55);
+    padding: 1px;
+}
+body{
+    
+    background: linear-gradient(to top,rgb(65, 45, 22),rgb(36, 49, 75));
+    align-self: center;
+    
+}
+main{
+    justify-self: center;
+    align-self: center;
+    
+}
+p{
+    margin-top: 15px;
+    color: rgb(163, 115, 55);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+#hollywoodIntroBox{
+    font-size: 22px;
+    border-style: groove;
+    border-width: 5px;
+    border-color: rgb(163, 115, 55);
+    padding: 2px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    align-self: center;
+    text-align: center;
+    color: rgb(163, 115, 55);
+    width: 820px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+    
+}
+#hollywoodInfoBox{
+    margin-top: 7px;
+    color: rgb(163, 115, 55);
+    border-color: rgb(163, 115, 55);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    border-style: groove;
+    border-width: 5px;
+    padding: 2px;
+
+}
+#hollywoodPicture{
+    color: rgb(163, 115, 55);
+    text-align: center;
+    align-self: center;
+}
+
+li{
+    padding: 3px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    
+}
+.movieBox{
+    width: auto;
+    height: auto;
+    border: 1px;
+    float: top;
+    align-self: auto;
+    text-align: center;
+}
+#genreIntro{
+    padding: 45px;
+    margin-top: 10px;
+    text-align: center;
+    align-self: center;
+    border: 1px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-style: dashed;
+    color: rgb(163, 115, 55);
+    
+}
+footer{
+    float: bottom;
+}
+a:link{
+    color:rgb(163, 115, 55);
+}
+a:visited{
+    color: rgb(75, 76, 77);
+    
+}
+a:hover{
+    color: rgb(214, 46, 4);
+}
+input[type="radio"]{
+    display: inline-flex;
+    font-size: 14px;
+    margin-top: 20px;
+    margin-right: 10px;
+    
+}
+#horrorRadioGroup{
+    align-self: center;
+    float: top;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+    color: rgb(163, 115, 55);
+}
+#actionRadioGroup{
+    align-self: center;
+    float: top;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+    color: rgb(163, 115, 55);
+}
+#comedyRadioGroup{
+    align-self: center;
+    float: top;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+    color: rgb(163, 115, 55);
+}
+#seasonPreviewBox{
+    text-align: center;
+    font-size: 35px;
+    padding-bottom: 75px;
+    color: rgb(163, 115, 55);
+}
+#seasonMovieBox{
+
+    display: inline-block;
+    width: 600px;
+    
+    
+}
+ul{
+    display: inline-block;
+    
+}
+#movieDataBox{
+    border-style: groove;
+    border-width: 5px;
+    border-radius: 5px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    border-color: rgb(163, 115, 55);
+    padding: 1px;
+}
+#genreCheckBox{
+    font-size: 22px;
+    border-style: groove;
+    border-width: 5px;
+    border-color: rgb(163, 115, 55);
+    padding: 2px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    align-self: center;
+    text-align: center;
+    color: rgb(163, 115, 55);
+    width: 820px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+#ticketPurchase{
+    font-size: 22px;
+    border-style: groove;
+    border-width: 5px;
+    border-color: rgb(163, 115, 55);
+    padding: 2px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    align-self: center;
+    text-align: center;
+    color: rgb(163, 115, 55);
+    width: 820px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}

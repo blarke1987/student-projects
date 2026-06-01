@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Horror</title>
+        <script src="js/modernizr.custom.05819.js" defer></script>
+        <link rel="stylesheet" href="index.css">
+
+        
+    </head>
+    
+    <body>
+        <a id="TopOfPage"></a>
+        
+        <header>
+            <h1>Horror</h1>
+        </header>
+        
+        <nav>
+            
+            <a href="../index.htm">Course Homepage</a> - <a href="../Project3/index.html">Main Page</a> - <a href="../Project3/Comedy.html">Comedy</a> - <a href="../Project3/Action.html">Action</a> - <a href="../Project3/Form.html">Contact Form</a>
+            
+        </nav>
+
+        <main>
+            <div id="genreIntro" class="genreIntro">
+                <p>The horror film genre is centered around creating feelings of fear, suspense, and dread in the audience. These films often feature elements such as supernatural creatures, monsters, killers, or other terrifying scenarios that evoke a sense of unease. Horror films utilize suspenseful pacing, unsettling visuals, and eerie sound design to build tension and deliver frightening experiences. While the primary aim is to scare and shock, horror films can also explore psychological fears, societal anxieties, and the human psyche. The genre encompasses various subgenres, including supernatural horror, slasher films, psychological horror, and more, catering to a wide range of preferences within the realm of fear and terror.</p>
+            </div>
+            <div id="seasonPreviewBox">
+                <h2>Welcome to Season One!</h2>
+                <h3>In season one we will be looking at the following films: </h3>
+                <div id="seasonMovieBox">
+                    <ul>
+                        <li>The Babadook</li>
+                        <li>The Shining</li>
+                        <li>It Follows</li>
+                    </ul>
+                </div>
+            </div>
+            <div id="movieDataBox">
+                
+                <div id="babadookBox" class="movieBox">
+                    <h3>The Babadook</h3>
+                    <figure>
+                        <img src="images/thebabadook.jpg" alt="The Babadook icon dipicting the titular character" title="The Babadook (released 2014)">
+                        <figcaption>"Unleash the Shadows Within: The Babadook's Tale of Terror"</figcaption>
+                    </figure>
+                </div>
+                <p>"The Babadook" is a psychological horror film that revolves around a mother and her young son who are haunted by a sinister entity called the Babadook. The creature appears after they read a mysterious pop-up book, and it begins to torment their lives, exploiting their fears and anxieties. As the mother's mental state deteriorates, the line between reality and delusion becomes blurred, leading to a tense and eerie exploration of grief, trauma, and the darkness within. The film delves into the psychological struggles of the characters and the terrifying manifestations of their inner demons, ultimately offering a metaphorical portrayal of coping with loss and the power of confronting one's fears.</p>
+            
+            
+                <div id="theshiningBox" class="movieBox">
+                    <h3>The Shining</h3>
+                    <figure>
+                        <img src="images/theshining.jpg" alt="The Shining movie poster showing a manic character over a yellow backdrop" title="The Shining (released 1980)">
+                        <figcaption>"Enter the Haunting Maze of Madness: The Shining's Chilling Descent into Darkness"</figcaption>
+                    </figure>
+                </div>
+                <p>"The Shining" is a psychological horror film that chronicles the descent into madness of Jack Torrance (Jack Nicholson), an aspiring writer who takes a winter caretaker job at the isolated Overlook Hotel with his family. As the family becomes snowbound and isolated, supernatural forces within the hotel begin to exploit Jack's vulnerabilities and stir up his violent tendencies, leading to a chilling transformation. Meanwhile, his young son Danny possesses psychic abilities that reveal the hotel's dark history and enable him to communicate with a cook who shares his gift. The film explores themes of isolation, the influence of malevolent spirits, and the fragility of sanity as the Torrance family faces a terrifying battle against their own demons and the malevolent forces that threaten to consume them."</p>
+                
+                <br>
+                <div id="itfollowsBox" class="movieBox">
+                    <h3>It Follows</h3>
+                    <figure>
+                        <img src="images/itfollows.jpg" alt="It Follows movie poster dipicting two lovers in a car under the title card" title="It Follows (released 2014)">
+                        <figcaption>"The Inescapable Pursuit: It Follows - A Heart-Pounding Dance with Death"</figcaption>
+                    </figure>
+                </div>
+                <p>"It Follows" is a horror film centered around a supernatural curse that is passed through sexual encounters. After Jay, a young woman, becomes the latest victim of the curse, she finds herself pursued by a relentless and shape-shifting entity that only she and others affected by the curse can see. The curse constantly walks towards its victims at a slow pace, and if it catches them, it results in their gruesome death. Jay and her friends must find a way to break the curse, leading them on a suspenseful and atmospheric journey through a world of fear and paranoia. The film explores themes of vulnerability, the consequences of actions, and the unsettling nature of an unseen threat that relentlessly pursues its victims.</p>
+            
+            </div>
+
+            <h2>Which film interests you the most?</h2>
+            <div id="horrorRadioGroup">
+                <div class="horrorRadioGroup">
+                    <input type="radio" value="The Babadook" name="horrorRadio" id="thebabadookRadio">
+                    <label for="thebabadookRadio" checked>The Babadook</label>
+                </div>
+                <div class="horrorRadioGroup">
+                    <input type="radio" value="The Shining" name="horrorRadio" id="theshiningRadio">
+                    <label for="theshiningRadio">The Shining</label>
+                </div>
+                <div class="horrorRadioGroup">
+                    <input type="radio" value="It Follows" name="horrorRadio" id="itfollowsRadio">
+                    <label for="itfollowsRadio">It Follows</label>
+                </div>
+                <input type="button" id="horrorSubmitBtn" value="Submit" onclick="getRadioValue()">
+                <br>
+                <label id="resultLabel"></label>
+                <p id="resultDataBabadook" style="display: none;"><b>Did you know:</b>"The Babadook," directed by Jennifer Kent and released in 2014, had a limited theatrical release and its production budget was relatively low. The movie's worldwide gross revenue was around $10.3 million. </p>
+                <p id="resultDataShining" style="display: none;"><b>Did you know:</b>"The Shining," directed by Stanley Kubrick and released in 1980, had an estimated production budget of around $19 million. The film's initial box office gross was approximately $44 million in the United States and Canada. Its total worldwide box office gross, including international markets, is estimated to be around $47 million.</p>
+                <p id="resultDataFollows" style="display: none;"><b>Did you know:</b>"It Follows," directed by David Robert Mitchell and released in 2014, had a production budget of around $2 million. The movie's worldwide gross revenue was approximately $23.3 million. </p>
+                <p><a href="#TopOfPage">Top Of Page</a></p>
+            </div>
+            
+        </main>
+        
+        
+        <footer id="footer">
+            
+            <p>EDUCATIONAL ONLY, NO COMMERCIAL VALUE.</p> 
+            <a href="mailto:blarke1987@yahoo.com">E-Mail Me Here</a>
+            <p id="validation">
+            <a href="https://validator.w3.org/nu/?doc=https%3A%2F%2Flarkeb347.macombserver.net%2Fitwp1100%2FProject1%2FSeasonOne.html" title="HTML5 Validation - W3C">HTML5 Validation</a></p>
+        </footer>
+        <script>
+
+
+
+            var thebabadookBtn = document.getElementById('thebabadookRadio');
+            var theshiningBtn = document.getElementById('theshiningRadio');
+            var itfollowsBtn = document.getElementById('itfollowsRadio');
+            var horrorSubmitBtn = document.getElementById('horrorSubmitBtn');
+            
+            var movieOneData = document.getElementById('resultDataBabadook');
+            var movieTwoData = document.getElementById('resultDataShining');
+            var movieThreeData = document.getElementById('resultDataFollows');
+
+            function getRadioValue(){
+                let selectedValue = '';
+                if (thebabadookBtn.checked) {
+                    selectedValue = thebabadookBtn.value;
+                    
+                    movieOneData.style.display = "block";
+                         
+                    horrorSubmitBtn.disabled = true;
+               } else if (theshiningRadio.checked){
+                    selectedValue = theshiningRadio.value;
+                    
+                    movieTwoData.style.display = "block";
+
+                    horrorSubmitBtn.disabled = true;
+                } else if (itfollowsRadio.checked){
+                    selectedValue = itfollowsRadio.value;
+                        
+                    movieThreeData.style.display = "block";
+                    
+                    horrorSubmitBtn.disabled = true;
+                }
+                const result = document.getElementById('resultLabel');
+                resultLabel.textContent = `Your selection is: ${selectedValue}`;
+            
+            }
+        </script>
+    </body>
+</html>

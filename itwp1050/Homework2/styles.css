@@ -1,0 +1,36 @@
+/*
+Homework 2
+Author: Brent Larke
+Date: 10/24/2024  
+
+Michigan Nature
+*/
+
+/*set the attributes for body*/
+body {
+    margin: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1em;
+    text-align: center;
+}
+/*set the color */
+* {
+    color:midnightblue;
+}
+/*set the attributes for the footer*/
+footer {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+/*set the attributes for the img*/
+img {
+    border: 1px solid black;
+    border-radius: 10px;
+}
+/*set the attributes for the external link*/
+.external-link::after {
+    content: " (external)";
+    color:rgb(91, 153, 29); 
+    font-style: italic;
+}
+

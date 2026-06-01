@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!--
+      JavaScript 7th Edition
+      Chapter 2
+      Hands-on Project 2-4
+
+      Author: Brent Larke
+      Date:   2/11/2024
+
+      Filename: index.htm
+   -->
+   <meta charset="utf-8" >
+   <meta name="viewport" content="width=device-width,initial-scale=1.0">
+   <title>Hands-on Project 2-4</title>
+   <link rel="stylesheet" href="styles.css" >
+   <script src="modernizr.custom.05819.js"></script>
+</head>
+
+<body>
+   <header>
+      <h1>
+         Hands-on Project 2-4
+      </h1>
+   </header>
+
+   <article>
+      <h2>Lunch selections</h2>
+      
+         <input type="checkbox" id="item1" value="10.95" >
+         <label for="item1">Fried chicken ($10.95)</label>
+         <input type="checkbox" id="item2" value="13.95" >
+         <label for="item2">Fried halibut ($13.95)</label>
+         <input type="checkbox" id="item3" value="9.95" >
+         <label for="item3">Hamburger ($9.95)</label>
+         <input type="checkbox" id="item4" value="18.95" >
+         <label for="item4">Grilled salmon ($18.95)</label>
+         <input type="checkbox" id="item5" value="7.95" >
+         <label for="item5">Side salad ($7.95)</label>
+         <input type="submit" id="submit" value="Submit" onclick="calcTotal()">
+
+         <div id="result-group">
+            
+            <p>Total Cost of Items: $<span id="foodTotal">0.00</span></p>
+            <p>Tax: $<span id="foodTax">0.00</span></p>
+            <p style="font-size: larger;">TOTAL: $<span id="totalBill">0.00</span></p>
+            
+         </div>
+      
+   </article>
+   <script>
+
+         //create starting variables
+         var cost;
+         var salesTaxRate = 0.07;
+
+         //create and connect our item variables
+         var item1 = document.getElementById("item1");
+         var item2 = document.getElementById("item2");
+         var item3 = document.getElementById("item3");
+         var item4 = document.getElementById("item4");
+         var item5 = document.getElementById("item5");
+
+         //create and connect our button 
+         var submitBtn = document.getElementById("submit");
+      
+      function calcTotal(){
+         
+         //set cost to zero
+         cost = 0;
+         
+         //create conditionals to see which items are checked
+         (item1.checked) ? (cost += 10.95) : (cost +=0);
+         (item2.checked) ? (cost += 13.95) : (cost +=0);
+         (item3.checked) ? (cost += 9.95) : (cost +=0);
+         (item4.checked) ? (cost += 18.95) : (cost +=0);
+         (item5.checked) ? (cost += 7.95) : (cost +=0);
+
+         //format the cost
+         var formattedCost = Number(cost.toFixed(2));
+         
+         //find the tax and format it
+         var tax = formattedCost * salesTaxRate;
+         var formattedTax = Number(tax.toFixed(2));
+         
+         //find the total and format it
+         var orderTotal = formattedCost + formattedTax;
+         var formattedTotal = Number(orderTotal.toFixed(2));
+         
+         //display our results
+         document.getElementById("foodTotal").innerHTML = formattedCost;
+         document.getElementById("foodTax").innerHTML = formattedTax;
+         document.getElementById("totalBill").innerHTML = formattedTotal;
+
+         
+      }
+      //create eventlistener for our button
+      submitBtn.addEventListener("click",calcTotal);
+   
+   </script>
+   <p>
+      <a href="../home.htm">Course Homepage</a>
+      <a href="https://validator.w3.org/nu/?doc=https%3A%2F%2Flarkeb347.macombserver.net%2Fitwp1100%2FHomework2%2FchapterTwoIndex.htm">W3C Validation</a>
+
+    </p>
+</body>
+</html>

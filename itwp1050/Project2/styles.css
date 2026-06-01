@@ -1,0 +1,265 @@
+/* 
+Filename: styles.css 
+Author: Brent Larke
+Course: 1050 ITCS
+Date: 11/11/2024
+Assignment: Stylesheet for Project 2
+*/
+
+/* set up a global variable */
+:root {
+    /* create variable for black color */
+    --blackColor: #000000;
+}
+
+/* create custom web font */
+@font-face {
+
+    font-family: 'Title Font';
+
+    /* set path to the web font */
+    src: url('webfonts/AmaticSC-Bold.ttf');
+    
+    /* setting the font style to normal */
+    font-style: normal;                 
+}
+
+/* style the body */
+body {
+
+    /* font stack for body */
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* set background color */
+    background-color: rgba(102, 204, 255, 0.4);
+}
+
+
+/* styling the paragraph elements */
+p {
+
+    /* indent the first line of text 1em */
+    text-indent: 1em;
+    
+    /* sets the line height to 1.5 times */
+    line-height: 1.5em;
+    
+    /* make the font size responsive to viewport */
+    font-size: 1.5vw;
+}
+
+/* style the h1 element */
+h1 {
+
+    /* font stack for h1 */
+    font-family: 'Title Font', Arial, Helvetica, sans-serif;
+
+    /* set font size to reponsive at 7vw  */
+    font-size: 7vw;
+
+    /* adding text shadow with color */
+    text-shadow: 1px 1px 4px #336699;
+}
+
+/* style the h2 element */
+h2 {
+
+    /* background image, set to center and repeat */
+    background: url('images/coloradomountains_bkgd.jpg') center repeat;
+
+    /* set text color to white for h2 */
+    color: white;
+
+    /* adding text shadow with h-offset, v-offset, blur radius, and we will use our blackColor variable */
+    text-shadow: 1px 1px 5px var(--blackColor);
+
+    /* add padding */
+    padding: 25px;
+
+    /* set border to have width, inset style and to use our blackColor variable */
+    border: 2px inset var(--blackColor);
+
+    /* set font variant to small caps */
+    font-variant: small-caps;
+
+    /*  create box shadow with specified offsets, color, blur radius, and inset style */
+    box-shadow: inset 5px 10px 20px #336699;
+
+    /* set font size to 3vw  */
+    font-size: 3vw;
+}
+
+/* style the h3 element */
+h3 {
+
+    /* set the font variant to normal */
+    font-variant: normal;
+
+    /* add padding */
+    padding: 5px;
+
+    /* set font size to reponsive at 2vw  */
+    font-size: 2vw;
+
+    /* create bottom border with 2px solid and use our blackColor variable */
+    border-bottom: 2px solid var(--blackColor);
+}
+
+/* style the h4 element */
+h4 {
+
+    /* set the font variant to normal */
+    font-variant: normal;
+
+    /* add padding */
+    padding: 5px;
+
+    /* set font size to reponsive at 1.75vw  */
+    font-size: 1.75vw;
+}
+
+/* style the h5 element */
+h5 {
+
+    /* italic font style */
+    font-style: italic;
+
+    /* set text color to DarkSlateGray */
+    color: DarkSlateGray;
+
+    /* set font size to reponsive at 1vw  */
+    font-size: 1vw;
+}
+
+/* styling for image */
+img {
+
+    /* float image to the right */
+    float: right;
+
+    /* set margin with 0 on top, 15px on right, bottom, and left */
+    margin: 0 15px 15px 15px;
+
+    /* create border with 1px solid black using our blackColor variable */
+    border: 1px solid var(--blackColor);
+}
+
+/* class for state flags */
+.stateflag {
+
+    /* float to the left */
+    float: left;
+
+    /* create  border with 1px inset using white */
+    border: 1px inset white;
+
+    /* set margin: 5px top, 15px right, 10px bottom, 0 left */
+    margin: 5px 15px 10px 0;
+
+    /* add box shadow using our blackColor variable */
+    box-shadow: 0px 3px 3px 1px var(--blackColor);
+}
+
+/* class for highlighting */
+.highlightSection {
+
+    /* add padding */
+    padding: 10px;
+
+    /* set background color to white */
+    background-color: white;
+
+    /* add box shadow with SteelBlue color */
+    box-shadow: 1px 1px 2px 1px SteelBlue;
+}
+
+/* class for copyright */
+.copyright {
+
+    /* set font size to 9px */
+    font-size: 9px;
+
+    /* set font style */
+    font-style: italic;
+
+    /* set text alignment */
+    text-align: center;
+
+    /* add padding */
+    padding: 10px;
+}
+
+/* style for list */
+ul li {
+
+    /* line height set to 1.5em */
+    line-height: 1.5em;
+
+    /* set font size to reponsive at 1.5vw  */
+    font-size: 1.5vw;
+}
+
+#validation {
+
+    /* set text alignment */
+    text-align: center;
+
+    /* set font size to 9px */
+    font-size: 11px;
+}
+
+/* style for anchor tags */
+a {
+
+    /* set text decoration */
+    text-decoration: underline;
+
+    /* set text color using our blackColor variable */
+    color: var(--blackColor);
+}
+
+/* style for unused anchor tags */
+a:link {
+
+    /* set text decoration */
+    text-decoration: underline;
+
+    /* set text color using our blackColor variable */
+    color: var(--blackColor);
+
+    /* set font weight */
+    font-weight: bold;
+}
+
+/* style for used anchor links */
+a:visited {
+
+    /* set text decoration */
+    text-decoration: underline;
+
+    /* set text color */
+    color: darkBlue;
+}
+
+/* style for anchor tags being hovered over */
+a:hover {
+
+    /* set text decoration */
+    text-decoration: none;
+
+    /* set text color */
+    color: DarkRed;
+
+    /* set font weight */
+    font-weight: bold;
+}
+
+/* style for anchor tags in use */
+a:active {
+
+    /* set text decoration */
+    text-decoration: underline wavy DarkRed;
+
+    /* set font weight */
+    font-weight: bold;
+}

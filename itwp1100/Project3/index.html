@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Web Project 3</title>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js" 
+            integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" 
+            crossorigin="anonymous">
+        </script>
+        <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js" 
+            integrity="sha256-VazP97ZCwtekAsvgPBSUwPFKdrwD3unUfSGVYrahUqU=" 
+            crossorigin="anonymous">
+        </script>
+        <script src="js/modernizr.custom.05819.js" defer></script>
+        <script src="js/jQuery.js" defer></script>
+        <link rel="stylesheet" href="index.css">
+        
+        
+    </head>
+    
+    <body>
+        <a id="TopOfPage"></a>
+        
+        <header>
+            <h1>The Movie Site</h1>
+        </header>
+        
+        <nav>
+            <a href="../home.htm">Course Homepage</a> - <a href="../Project3/Horror.html">Horror</a> - <a href="../Project3/Action.html">Action</a> - <a href="../Project3/Comedy.html">Comedy</a> - <a href="../Project3/Form.html">Contact Form</a>
+        </nav>
+
+        <main>
+            <h2>Welcome to the Website that was designed for film lovers!</h2>
+            
+                
+            <div id="hollywoodPicture">
+                <figure>
+                    <img src="images/hollywood.jpg" class="center" alt="the hollywood sign on the hills shown at night" title="Hollywood Sign located in Los Angeles ">
+                    <figcaption>"Guardian of Dreams: The Hollywood Sign stands tall, an eternal symbol of the silver screen's magic and the pursuit of cinematic aspirations."</figcaption>
+                </figure>
+            </div>
+
+            <div id="hollywoodIntroBox">
+                <p>
+                    The history of Hollywood is a fascinating journey that spans over a century, filled with technological advancements, cultural shifts, and the creation of some of the most iconic films and stars in the world. Here's a brief overview of the history of Hollywood:
+                </p>
+            </div>
+            
+            
+            <div id="hollywoodInfoBox">
+                <ol>
+                    <li><b>Early Beginnings (Late 19th to Early 20th Century):</b> The history of Hollywood can be traced back to the late 19th century when pioneers like Thomas Edison and the Lumière brothers developed early motion picture technology. In the early 20th century, filmmakers sought locations with varied landscapes and consistent weather, which led to the establishment of Hollywood as a prime filming location due to its sunny climate and diverse scenery.</li>
+                    <li><b>System and the Golden Age (1920s-1950s):</b> The 1920s saw the rise of the studio system, where major studios like Paramount, Warner Bros., MGM, and others controlled every aspect of film production, from scriptwriting to distribution. This era is often referred to as Hollywood's Golden Age, producing legendary films and stars such as "Gone with the Wind," "Casablanca," Charlie Chaplin, Humphrey Bogart, Marilyn Monroe, and more.</li>
+                    <li><b>Introduction of Sound (Late 1920s):</b> The late 1920s marked a significant technological shift with the introduction of synchronized sound, leading to the creation of the first "talkie" film, "The Jazz Singer" in 1927. This innovation revolutionized the industry and led to a surge in musicals and other types of films that embraced sound.</li>
+                    <li><b>Great Depression and World War II (1930s-1940s):</b> Despite the economic challenges posed by the Great Depression, Hollywood continued to produce movies that provided an escape for the public. During World War II, the industry played a role in boosting morale by producing propaganda films and patriotic content.</li>
+                    <li><b>Post-War Changes and Decline (1950s-1960s):</b> The post-war era saw the rise of television, which led to a decline in movie attendance. To compete, Hollywood introduced widescreen formats like CinemaScope and experimented with 3D. The 1950s also witnessed the emergence of method acting and more complex narratives.</li>
+                    <li><b>Hollywood and Blockbusters (1970s-1980s):</b> The 1970s brought about a significant shift in filmmaking with the rise of the New Hollywood movement. Filmmakers like Francis Ford Coppola, Martin Scorsese, and Steven Spielberg challenged traditional studio norms with films like "The Godfather," "Taxi Driver," and "Jaws." The late 1970s and 1980s saw the rise of the blockbuster phenomenon with films like "Star Wars," "Indiana Jones," and "E.T."</li>
+                    <li><b>Era (1990s-Present):</b> The 1990s and beyond witnessed the advancement of digital technology, leading to innovations in visual effects and CGI. Independent cinema gained prominence, and diverse storytelling styles emerged. Hollywood continued to produce influential films and franchises like the Harry Potter series, Marvel Cinematic Universe, and more.</li>
+                </ol>
+            </div>
+            <div id="hollywoodOutroBox">
+                <p>
+                    Throughout its history, Hollywood has been a reflection of societal changes, cultural trends, and technological progress. It has given birth to countless legendary filmmakers, actors, and iconic films that have left an indelible mark on global pop culture.
+                </p>
+            </div>
+
+            <div id="genreCheckBox">
+                <p>Please select your favorite recent decade(s) for film below:</p>
+                <input type="checkbox" id="2020sCheckBox" value="2020s">
+                <label for="2020sCheckBox">2020s</label>
+                <input type="checkbox" id="2010sCheckBox" value="2010s">
+                <label for="2010sCheckBox">2010s</label>
+                <input type="checkbox" id="2000sCheckBox" value="2000s">
+                <label for="2000sCheckBox">2000s</label>
+                <input type="checkbox" id="1990sCheckBox" value="1990s">
+                <label for="1990sCheckBox">1990s</label>
+                <input type="checkbox" id="1980sCheckBox" value="1980s">
+                <label for="1980sCheckBox">1980s</label>
+                
+                <input type="button" id="recommendBtn" value="Submit" onclick="fun2()">
+
+                <br>
+                <label id="resultListLabel"><b>Recommendations from this website: </b></label>
+                <p id="movieOne" style="display: none;">The Babadook (2014)</p>
+                <p id="movieTwo" style="display: none;">The Shining (1980)</p>
+                <p id="movieThree" style="display: none;">It Follows (2014)</p>
+
+                <p id="movieFour" style="display: none;">Everything Everywhere All at Once (2022)</p>
+                <p id="movieFive" style="display: none;">Eraser (1996)</p>
+                <p id="movieSix" style="display: none;">Bullet Train (2022)</p>
+
+                <p id="movieSeven" style="display: none;">Don't Look Up (2021)</p>
+                <p id="movieEight" style="display: none;">Dumb and Dumber (1994)</p>
+                <p id="movieNine" style="display: none;">Step Brothers (2008)</p>
+                
+
+
+            </div>
+            
+            
+
+        </main>
+        
+        <article>
+            <div id="ticketPurchase">
+                <h3>Ticket Calculator</h3>
+                <h4>The current national average ticket price is: $9.53. That might not be the case in your area. Use the calculator below to discover the cost of your tickets!</h4>
+                <label>Tickets to purchase:</label>
+            
+                <input type="text" id="ticketBuyers" placeholder="Enter Amount of People" maxlength="10">
+                <input type="text" id="ticketPrice" placeholder="Enter Price of Ticket" maxlength="10">
+            
+                <input type="button" id="btn1" value="Click Me" onclick="fun1()">
+
+                
+                <input type="text" readonly id="output1">
+                <input type="text" readonly id="output2">
+                <p><a href="#TopOfPage">Top Of Page</a></p>
+            </div>
+        </article>
+
+        <section>
+            <h2>Frequently Asked Questions</h2>
+            <dl id="faq">
+               <dt class="hiddenAnswer">When was the first movie ever made?</dt>
+               <dd>
+                  <p>The first feature-length movie is generally considered to be "The Story of the 
+                     Kelly Gang," which was produced in Australia in 1906. Directed by Charles Tait,
+                     the film depicted the life of the notorious Australian outlaw Ned Kelly and ran 
+                     for approximately 70 minutes. It marked a significant milestone in the history 
+                     of cinema, as it was one of the earliest examples of a multi-reel, narrative-driven 
+                     film intended for theatrical exhibition. Despite being made over a century ago, "The
+                     Story of the Kelly Gang" remains an important landmark in the development of 
+                     filmmaking and the evolution of cinema as an art form.
+                  </p>
+               </dd> 
+               <dt class="hiddenAnswer">What is the highest-grossing movie of all time?</dt>
+               <dd>
+                  <p>The highest-grossing movie of all time, as of my last update in January 2022, is 
+                     "Avatar," directed by James Cameron. Released in 2009, "Avatar" captivated audiences 
+                     worldwide with its groundbreaking visual effects and immersive storytelling. Set on 
+                     the lush alien world of Pandora, the film follows the journey of Jake Sully, a paraplegic 
+                     marine who becomes involved in a conflict between humans and the indigenous Na'vi people. 
+                     With a total box office gross of over $2.8 billion USD, "Avatar" surpassed the previous 
+                     record-holder, "Avengers: Endgame," to claim the top spot. Its success can be attributed 
+                     to its innovative use of 3D technology, compelling characters, and themes of environmentalism
+                     and cultural imperialism. James Cameron's visionary direction and meticulous attention to 
+                     detail helped "Avatar" achieve unparalleled success in the realm of cinema, solidifying 
+                     its place as the highest-grossing film in history.
+                  </p>
+               </dd>         
+               <dt class="hiddenAnswer">Who is the highest-paid actor/actress in Hollywood?</dt>
+               <dd>
+                  <p>As of January 2022, the title of the highest-paid actor/actress in 
+                     Hollywood fluctuates over time due to various factors such as box office success, 
+                     endorsement deals, and project demand. However, historically, actors like 
+                     Dwayne "The Rock" Johnson, Robert Downey Jr., and Scarlett Johansson have frequently 
+                     ranked among the highest-paid in the industry. Their earnings stem not only from acting 
+                     roles but also from ventures such as producing, directing, and brand partnerships. The 
+                     rankings can vary annually based on the success of their projects and negotiations for 
+                     future roles. Overall, the highest-paid actors and actresses are typically those who have 
+                     established themselves as box office draws and have a strong presence both on and off-screen.<a href="#">website</a>.
+                  </p>
+               </dd>          
+               <dt class="hiddenAnswer">What are the most critically acclaimed movies of all time?</dt>
+               <dd>
+                  <p>Determining the most critically acclaimed movies of all time is subjective and often 
+                     depends on the criteria used for evaluation. However, certain films have consistently 
+                     appeared at the top of lists compiled by critics, scholars, and audiences alike. 
+                     Classics like "Citizen Kane," directed by Orson Welles, are frequently praised for their 
+                     groundbreaking techniques and narrative innovation. Other acclaimed films include "The 
+                     Godfather" directed by Francis Ford Coppola, which is lauded for its powerful storytelling 
+                     and performances, and "Casablanca" directed by Michael Curtiz, celebrated for its timeless 
+                     romance and memorable dialogue. More recent additions to the canon of critically acclaimed 
+                     movies include "The Shawshank Redemption" directed by Frank Darabont, praised for its emotional 
+                     depth and poignant themes, and "Schindler's List" directed by Steven Spielberg, which is 
+                     recognized for its harrowing portrayal of the Holocaust. Ultimately, the most critically 
+                     acclaimed movies often transcend their respective genres and eras, resonating with audiences 
+                     for their artistic merit, cultural significance, and lasting impact. This author's personal favorite is "Good Will Hunting."
+                  </p>
+               </dd>
+               <dt class="hiddenAnswer">What are some upcoming movie releases to look forward to?</dt>         
+               <dd>
+                  <p>"The Watchers", "Alien: Romulus", "A Quiet Place: Day One", "Civil War", "Dune: Part 2", 
+                     "Godzilla x Kong: The New Empire", "Monkey Man", "Argylle", "Kung Fu Panda 4", "Arthur the King", 
+                     "The Beekeeper", "The First Omen", "Kingdom of the Planet of the Apes", "Back to Black", "The Strangers: Chapter 1"</p>
+               </dd>  
+               <dt class="hiddenAnswer">How do movies get nominated for awards like the Oscars?</dt>
+               <dd>
+                  <p>Movies get nominated for awards like the Oscars through a multi-step process that involves 
+                     industry professionals and voting members of various organizations. For the Academy Awards, 
+                     which are among the most prestigious in the film industry, films are typically submitted for 
+                     consideration by their respective studios. Once submitted, they may go through preliminary 
+                     screenings to ensure they meet eligibility criteria. After this, voting members of the Academy 
+                     of Motion Picture Arts and Sciences, consisting of actors, directors, producers, and other 
+                     industry professionals, participate in nominating and selecting the final nominees. This 
+                     involves several rounds of voting across different categories, culminating in the announcement 
+                     of the official nominees. The nomination process considers various factors, including artistic 
+                     merit, technical achievement, and overall impact, leading to a diverse selection of films representing the best of the year.</p>
+               </dd> 
+               <dt class="hiddenAnswer">How do special effects in movies work?</dt>
+               <dd>
+                  <p>Special effects in movies involve a combination of practical effects and computer-generated 
+                     imagery (CGI) to create visually stunning and realistic scenes that enhance the storytelling. 
+                     Practical effects refer to physical techniques such as puppetry, makeup, prosthetics, animatronics, 
+                     and scale models, which are often used to create tangible elements on set. On the other hand, 
+                     CGI involves the use of computer software to generate imagery that would be impractical, 
+                     expensive, or impossible to achieve practically. This can include anything from creating 
+                     fantastical creatures and environments to enhancing stunts and action sequences. The seamless 
+                     integration of practical effects and CGI allows filmmakers to bring imaginative worlds and 
+                     breathtaking visuals to life on the screen, captivating audiences and enhancing the overall movie-watching experience.</p>
+               </dd>         
+               <dt class="hiddenAnswer">What is the difference between a remake, a reboot, and a sequel?</dt>
+               <dd>
+                  <p>In the realm of filmmaking, distinctions are made between remakes, reboots, and sequels, 
+                     each with its own characteristics and purpose. A remake refers to a new version of an 
+                     existing film, often with updated visuals, technology, and sometimes alterations to the 
+                     storyline or characters. Reboots, on the other hand, typically involve a fresh start for 
+                     a franchise, disregarding previous continuity or serving as a modern reinterpretation of 
+                     the original concept. They aim to revitalize or reimagine a property for a new audience 
+                     while preserving its core elements. Sequels continue the narrative of a previous film, 
+                     building upon established characters and storylines. They can expand upon the original 
+                     story, introduce new conflicts, or explore different facets of the established universe. 
+                     Each of these approaches allows filmmakers to revisit familiar stories or characters in ways 
+                     that resonate with contemporary audiences while honoring the legacy of the original work.</p>
+               </dd>
+               <dt class="hiddenAnswer">How do movies impact society and culture?</dt>
+               <dd>
+                  <p>Movies have a profound impact on society and culture, serving as reflections of the human 
+                     experience, catalysts for social change, and sources of inspiration and entertainment. They 
+                     provide a platform for storytelling that allows audiences to explore diverse perspectives, 
+                     experiences, and emotions, fostering empathy and understanding. Moreover, movies have the 
+                     power to shape public opinion, influence societal norms, and spark conversations about 
+                     important issues such as politics, identity, and morality. Through their portrayal of complex 
+                     characters, thought-provoking themes, and compelling narratives, movies can challenge stereotypes, 
+                     provoke introspection, and inspire positive change. Additionally, the global reach of cinema 
+                     enables films to transcend cultural barriers, fostering connections and shared experiences 
+                     among people from different backgrounds. Ultimately, movies play a vital role in shaping the 
+                     cultural landscape, shaping our collective imagination, and contributing to the fabric of society.</p>
+               </dd>
+               <dt class="hiddenAnswer">Which stars came from each decade?</dt>
+               <dd>
+                    <div class="decBox">
+                        <p>1920s:</p>
+                            <ul>
+                                <li>Charlie Chaplin
+                                </li>
+                                <li>Buster Keaton
+                                </li>
+                                <li>Mary Pickford
+                                </li>
+                                <li>Rudolph Valentino
+                                </li>
+                            </ul>
+                    </div>
+                    <div class="decBox">
+                        <p>1930s:</p>
+                            <ul>
+                                <li>Clark Gable
+                                </li>
+                                <li>Bette Davis
+                                </li>
+                                <li>Jean Harlow
+                                </li>
+                                <li>Shirley Temple
+                                </li>
+                            </ul>
+                    </div>
+                    <div class="decBox">
+                        <p>1940s:</p>
+                            <ul>
+                                <li>Humphrey Bogart
+                                </li>
+                                <li>Ingrid Bergman
+                                </li>
+                                <li>Cary Grant
+                                </li>
+                                <li>Katharine Hepburn
+                                </li>
+                            </ul>
+                    </div>
+                    <div class="decBox">
+                        <p>1950s:</p>
+                            <ul>
+                                <li>Marlon Brando
+                                </li>
+                                <li>Marilyn Monroe
+                                </li>
+                                <li>James Dean
+                                </li>
+                                <li>Audrey Hepburn
+                                </li>
+                            </ul>
+                    </div>
+                    <div class="decBox">
+                        <p>1960s:</p>
+                            <ul>
+                                <li>Elizabeth Taylor
+                                </li>
+                                <li>Paul Newman
+                                </li>
+                                <li>Sophia Loren
+                                </li>
+                                <li>Sean Connery
+                                </li>
+                            </ul>
+                    </div>    
+                    <div class="decBox">
+                        <p>1970s:</p>
+                            <ul>
+                                <li>Al Pacino
+                                </li>
+                                <li>Robert De Niro
+                                </li>
+                                <li>Meryl Streep
+                                </li>
+                                <li>Jack Nicholson
+                                </li>
+                            </ul>
+                    </div>
+                    <div class="decBox">
+                        <p>1980s:</p>
+                            <ul>
+                                <li>Tom Cruise
+                                </li>
+                                <li>Arnold Schwarzenegger
+                                </li>
+                                <li>Sigourney Weaver
+                                </li>
+                                <li>Harrison Ford
+                                </li>
+                            </ul>
+                    </div>                        
+                    <div class="decBox">
+                        <p>1990s:</p>
+                            <ul>
+                                <li>Tom Hanks
+                                </li>
+                                <li>Julia Roberts
+                                </li>
+                                <li>Brad Pitt
+                                </li>
+                                <li>Nicole Kidman
+                                </li>
+                            </ul>
+                    </div>
+                    <div class="decBox">
+                        <p>2000s:</p>
+                            <ul>
+                                <li>Leonardo DiCaprio
+                                </li>
+                                <li>Angelina Jolie
+                                </li>
+                                <li>Will Smith
+                                </li>
+                                <li>Sandra Bullock
+                                </li>
+                            </ul>
+                    </div>
+                    <div class="decBox">
+                        <p>2010s:</p>
+                            <ul>
+                                <li>Jennifer Lawrence
+                                </li>
+                                <li>Dwayne Johnson
+                                </li>
+                                <li>Scarlett Johansson
+                                </li>
+                                <li>Ryan Gosling
+                                </li>
+                            </ul>
+                    </div>
+               </dd>          
+            </dl>
+         </section>
+        
+        <footer>
+            <a href="mailto:blarke1987@yahoo.com">E-Mail Me Here</a>
+            <!-- Hyperlink for W3C validation -->
+            <p id="validation">
+            <a href="" title="HTML5 Validation - W3C">HTML5 Validation</a></p>
+        </footer>
+    
+
+        
+        <script>      
+
+            var recBtn = document.getElementById('recommendBtn');
+            
+        
+            var checkboxOne = document.getElementById('2020sCheckBox');
+            var checkboxTwo = document.getElementById('2010sCheckBox');
+            var checkboxThree = document.getElementById('2000sCheckBox');
+            var checkboxFour = document.getElementById('1990sCheckBox');
+            var checkboxFive = document.getElementById('1980sCheckBox');
+
+            var movie1 = document.getElementById('movieOne');
+            var movie2 = document.getElementById('movieTwo');
+            var movie3 = document.getElementById('movieThree');
+            var movie4 = document.getElementById('movieFour');
+            var movie5 = document.getElementById('movieFive');
+            var movie6 = document.getElementById('movieSix');
+            var movie7 = document.getElementById('movieSeven');
+            var movie8 = document.getElementById('movieEight');
+            var movie9 = document.getElementById('movieNine');
+
+            function fun2(){
+                let selectedBoxes = "";
+                if (checkboxOne.checked){
+                    selectedBoxes += checkboxOne.value;
+                    movie4.style.display = "block";
+                    movie6.style.display = "block";
+                    movie7.style.display = "block";
+                    recBtn.disabled = true;
+                } if (checkboxTwo.checked){
+                    movie1.style.display = "block";
+                    movie3.style.display = "block";
+                    recBtn.disabled = true;
+                } if (checkboxThree.checked){
+                    movie9.style.display = "block";
+                    recBtn.disabled = true;
+                } if (checkboxFour.checked){
+                    movie8.style.display = "block";
+                    movie5.style.display = "block";
+                    recBtn.disabled = true;
+                } if (checkboxFive.checked){
+                    movie2.style.display = "block";
+                    recBtn.disabled = true;
+                } 
+            }
+            
+
+
+
+            var btn = document.getElementById('btn1');
+            var out1 = document.getElementById('output1');
+            var out2 = document.getElementById('output2');
+            
+            function fun1(){
+                var amountOfPeople = document.getElementById('ticketBuyers').value;
+                var ticketPrice = document.getElementById('ticketPrice').value;
+
+                amountOfPeople = parseInt(amountOfPeople);
+                ticketPrice = parseFloat(ticketPrice);
+                
+                //console.log(amountOfPeople,ticketPrice)
+                var total = amountOfPeople * ticketPrice;
+
+                var message = "";
+                if (amountOfPeople>=10){
+                    message = "Wow! That's a big group";
+                } else if (amountOfPeople>=5 && amountOfPeople<10){
+                    message = "You've got some friends.";
+                } else {
+                    message = "Small group for big fun!"
+                    
+                }
+
+                
+                
+                out1.value = (message);
+                out2.value = ("The total is: $"+total);
+            }
+            btn.addEventListener('click',fun1);
+        </script>
+    </body>
+</html>
